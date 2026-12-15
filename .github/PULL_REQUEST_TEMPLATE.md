@@ -16,7 +16,7 @@ Describe the user-visible behavior and the affected entry point.
 - [ ] Tests and smoke checks cover the changed behavior.
 - [ ] Documentation and release notes are updated when needed.
 - [ ] No secrets, generated binaries, local configuration or personal files are included.
-- [ ] License and version metadata remain consistent.
+- [ ] Licensing status and version metadata remain consistent.
 - [ ] The independent end-of-slice review is complete and its findings were considered.
 - [ ] I resolved every review conversation and recorded remaining uncertainty.
 

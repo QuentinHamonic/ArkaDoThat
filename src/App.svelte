@@ -787,10 +787,6 @@
         <div><strong>{t.data}</strong><span class="setting-state">{t.localOnly}</span></div>
       </div>
       <div class="settings-card">
-        <div><strong>{t.license}</strong><span class="setting-state">{t.licenseShort}</span></div>
-        <p class="setting-detail">{t.licenseNotice} <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noreferrer">{t.viewLicense}</a></p>
-      </div>
-      <div class="settings-card">
         <div>
           <label for="language-select"><strong>{t.language}</strong></label>
           <select id="language-select" class="language-select" value={language} on:change={(event) => setLanguage(event.currentTarget.value as Language)}>

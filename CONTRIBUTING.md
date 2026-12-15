@@ -33,7 +33,3 @@ The connector smoke tests and the Playwright journey are required when the chang
 ## Commits
 
 Use a short imperative subject with a project type such as feat, fix, docs, test, refactor, chore or ci. Do not commit secrets, generated binaries, local configuration or personal project files.
-
-## License
-
-Contributions are released under the GNU General Public License v3 or later, as described in LICENSE.

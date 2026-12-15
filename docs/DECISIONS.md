@@ -20,15 +20,15 @@ The product draws on Markdown TODO extensions that keep the list human and diffa
 
 ## 2026-11-12 — English by default, French as an option
 
-ArkaDoThat is going open source, so the code, documentation, connector messages and default interface are in English. The interface keeps a French dictionary selectable in Settings. Strings live in a small typed dictionary (`src/lib/i18n.ts`) with no i18n dependency: two languages and a few dozen strings do not justify one. Backend error messages and MCP descriptions stay English only, because they are read by developers and AI clients.
+ArkaDoThat is published publicly and keeps its developer-facing surfaces in English. The interface keeps a French dictionary selectable in Settings. Strings live in a small typed dictionary (`src/lib/i18n.ts`) with no i18n dependency: two languages and a few dozen strings do not justify one. Backend error messages and MCP descriptions stay English only, because they are read by developers and AI clients.
 
 ## 2026-11-12 — One task syntax for the core and the webview
 
 A task line starts, after optional spaces or tabs, with `- [ ]`, `- [x]` or `- [X]`, followed by at least one space or tab and a non-empty title (trimmed). Anything else, such as `- [ ]` in the middle of a line, `-[ ] title` or an empty `- [ ]`, stays plain text. The Rust core (`parse_task_line`) and the webview (`src/lib/todo.ts`) both test this rule against the same table, `crates/taskhud-core/fixtures/task-syntax.json`, so their task IDs and line numbers cannot drift apart.
 
-## 2026-11-27 — GPL-3.0-or-later as the project license
+## 2026-12-15 — Licensing deferred
 
-The repository uses the GNU General Public License version 3 or any later version. The license file, README, package metadata and Rust manifests must keep this choice aligned.
+The repository does not publish a project license for now. The `LICENSE` file, package metadata and Rust manifests must stay absent until a licensing decision is documented and reviewed.
 
 ## 2026-11-27 — `dev` is the integration branch
 

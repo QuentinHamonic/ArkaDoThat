@@ -77,7 +77,7 @@ The solo path is deliberately explicit because GitHub refuses to count the autho
 - Open the pull request before merging.
 - Wait for every applicable CI job.
 - Read the diff from dev, including deleted and untracked files that will be committed.
-- Check the user-visible path, the failure path, tests, documentation, license and generated-file rules.
+- Check the user-visible path, the failure path, tests, documentation, licensing status and generated-file rules.
 - Resolve every conversation and record any unverified platform check.
 - Merge only after the checklist is complete.
 

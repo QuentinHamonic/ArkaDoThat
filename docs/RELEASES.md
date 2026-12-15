@@ -35,7 +35,7 @@ Create docs/releases/vX.Y.Z.md from this checklist.
 - [ ] The browser UI journey passes with the required Playwright environment.
 - [ ] The native desktop journey is observed on each platform claimed by the release.
 - [ ] The secret scan and dependency review pass.
-- [ ] The license, README, documentation and known limitations are accurate.
+- [ ] The licensing status, README, documentation and known limitations are accurate.
 
 ### Publication
 
