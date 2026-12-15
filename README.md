@@ -62,7 +62,3 @@ The acceptance contract is in [docs/SPEC.md](docs/SPEC.md).
 ## Development and releases
 
 The repository follows the [ArkaDoThat delivery workflow](docs/WORKFLOW.md). Release planning and version gates live in [docs/RELEASES.md](docs/RELEASES.md).
-
-## License
-
-ArkaDoThat is licensed under the GNU General Public License v3 or later. See [LICENSE](LICENSE).
